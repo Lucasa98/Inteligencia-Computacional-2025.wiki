@@ -146,8 +146,8 @@ $$
 	&= 2 \frac{e^{-v_j(n)}}{(1 + e^{-v_j(n)})^2}\\
 	&= 2 \frac{1}{1 + e^{-v_j(n)}} \frac{e^{-v_j(n)}}{1 + e^{-v_j(n)}}\\
 	&= 2 \frac{1}{1 + e^{-v_j(n)}} \frac{-1+1+e^{-v_j(n)}}{1 + e^{-v_j(n)}}\\
-	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left( \frac{-1}{1 + e^{-v_j(n)}} + \frac{1 + e^{-v_j(n)}}{1 + e^{-v_j(n)}} \right)\\
-	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left( 1 - \frac{1}{1+e^{-v_j(n)}} \right)\\
+	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left\( \frac{-1}{1 + e^{-v_j(n)}} + \frac{1 + e^{-v_j(n)}}{1 + e^{-v_j(n)}} \right)\\
+	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left\( 1 - \frac{1}{1+e^{-v_j(n)}} \right)\\
 \end{align*}
 $$
 
