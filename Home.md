@@ -1,0 +1,101 @@
+- [[Perceptron Simple|Perceptrón simple]]
+	- [[Perceptron Simple#La neurona biológica|Neurona biológica]]
+	- [[Perceptron Simple#Modelo simplificado de una neurona|Modelo simplificado]]
+	- [[Perceptron Simple#Método del gradiente|Método del gradiente]]
+- [[Perceptrón Multicapa|Perceptrón multicapa]]
+	- [[Perceptrón Multicapa#Regiones de decisión|Regiones de decisión]]
+	- [[Perceptrón Multicapa#Backpropagation (retropropagación)|Backpropagation]]
+- [[Redes con funciones de base radial]]
+	- [[Redes con funciones de base radial#Entrenamiento|Entrenamiento no-supervisado]]
+		- [[Redes con funciones de base radial#k-means|k-means batch]]
+		- k-means online
+	- Entrenamiento supervisado
+- Redes Neuronales Dinámicas
+	- Clasificación
+	- Redes de Hopfield
+		- Almacenamiento (entrenamiento)
+		- Recuperación (prueba)
+		- Campos energéticos
+	- Retropropagación a través del tiempo
+	- NN con retardo en el tiempo
+		NN de Elman y Jordan
+- Capacidad de generalización
+	- Superficies de error
+	- Sobre entrenamiento
+		- Corte temprano
+	- Estimación de la capacidad de generalización
+		- Validación cruzada
+			- K-fold
+			- Leave-1-out
+			- Solapamiento
+			- Reposición
+	- Medidas de desempeño para clasificación binaria
+		- Matriz de confusión
+		- Sensibilidad y especificidad
+		- Precisión
+		- Exactitud
+		- F1
+		- G
+		- Error Relativo
+	- Medidas de desempeño para regresión
+		- Error absoluto medio
+		- Error cuadrático medio
+		- Raíz del error cuadrático medio
+		- Otros
+- Métodos no neuronales
+- Mapas auto-organizativos
+	- SOM
+		- Arquitectura
+			- Formas
+			- Vecindad
+			- Alcance
+			- Excitación
+		- Funciones de excitación
+			- Uniforme
+			- Gaussiana
+			- Sombrero mexicano
+		- Entrenamiento
+			- Ordenamiento topológico
+			- Transición
+			- Convergencia
+			- Formación de mapas topológicos
+		- SOM como clasificador
+	- Cuantización vectorial con aprendizaje (LVQ)
+		- LVQ 1
+- Clasificación de redes neuronales
+- Introducción al aprendizaje profundo
+	- Programación diferenciable
+- Bases estadísticas del reconocimiento de patrones
+	- Aproximación geométrica/estadística
+	- Aproximación estructural/sintáctica
+	- Clasificación estadística
+	- Extracción
+	- Clasificador estadístico
+- [[Inteligencia Colectiva|Inteligencia Colectiva]]
+	- [[Inteligencia Colectiva#Autómatas|Autómatas]]
+	- [[Inteligencia Colectiva#Agentes|Agentes]]
+	- Inteligencia Colectiva
+		- [[Inteligencia Colectiva#Algoritmos genéticos|Algoritmos genéticos]]
+			- [[Inteligencia Colectiva#Representación|Representación]]
+			- [[Inteligencia Colectiva#Función de aptitud|Función de aptitud]]
+			- [[Inteligencia Colectiva#Operadores genéticos|Operadores Genéticos]]
+				- [[Inteligencia Colectiva#Operadores de selección|Operadores de selección]]
+					- [[Inteligencia Colectiva#Método de la ruleta|Ruleta]]
+					- [[Inteligencia Colectiva#Método de ventanas|Ventanas]]
+					- [[Inteligencia Colectiva#Método de competencias|Competencias]]
+				- [[Inteligencia Colectiva#Operadores de variación|Operadores de Variación]]
+					- [[Inteligencia Colectiva#Cruza simple|Cruza]]
+					- [[Inteligencia Colectiva#Mutación|Mutación]]
+				- [[Inteligencia Colectiva#Operadores de reemplazo|Operadores de reemplazo]]
+		- [[Inteligencia Colectiva#|Algoritmos evolutivos]]
+		- [[Inteligencia Colectiva#Programación genética|Programación genética]]
+	- [[Inteligencia Colectiva#Restricciones del dominio|Restricciones de dominio]]
+- [[Inteligencia de enjambres|Inteligencia de Enjambres]]
+	- [[Inteligencia de enjambres#Colonia de hormigas|Colonia de Hormigas]]
+		- [[Inteligencia de enjambres#Colonia de hormigas simple (sACO)|sACO]]
+		- [[Inteligencia de enjambres#Sistema de hormigas (AS)|ACO]]
+	- [[Inteligencia de enjambres#Enjambre de partículas (swarm)|Enjambre de partículas]]
+		- [[Inteligencia de enjambres#Algoritmo de enjambre del mejor global (gEP)|Mejor global]]
+		- [[Inteligencia de enjambres#Algoritmo de mejor local|Mejor local]]
+- [[Lógica Borrosa|Lógica Borrosa]]
+	- 
