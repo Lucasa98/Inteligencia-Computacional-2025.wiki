@@ -4,13 +4,13 @@ Un problema que nos encontramos con el perceptrón simple es que las **regiones 
 
 Al conectar las salidas de algunas neuronas con las entradas de otras, podemos lograr una mayor capacidad de generalización. Por ejemplo, en el caso del XOR, no existe una recta que lo resuelva (que incluya las regiones de salida $+1$ y excluya las de salida $-1$), pero podemos tener dos neuronas que *"encierren"* los casos de salida $+1$ y otra neurona que decida a partir de las salidas de estas dos neuronas.
 
-[xor multicapa](https://github.com/user-attachments/assets/148c3522-c984-48bb-9a50-6f24aef1f274)
+![xor multicapa](https://github.com/user-attachments/assets/148c3522-c984-48bb-9a50-6f24aef1f274)
 
 ## Regiones de decisión
 
 Las regiones de decisión que podemos generar según la arquitectura (cantidad de neuronas y capas) pueden verse en este diagrama.
 
-[regiones decision](https://github.com/user-attachments/assets/9b873a62-c21a-4e31-825d-da19abcd1698)
+![regiones decision](https://github.com/user-attachments/assets/9b873a62-c21a-4e31-825d-da19abcd1698)
 
 ## Arquitectura
 
@@ -81,7 +81,7 @@ $$
 
 La pregunta que surge ahora es **cómo ajustar los pesos de cada neurona**.
 
-Primero debemos establecer un **criterio de error**. Dado que tendremos un vector de salida en lugar de una salida única, no podemos usar el [[Perceptron Simple#Caso lineal|error instantáneo]] como hacíamos con el perceptrón simple. En nuestro caso vamos a usar la **suma del error cuadrático instantáneo**:
+Primero debemos establecer un **criterio de error**. Dado que tendremos un vector de salida en lugar de una salida única, no podemos usar el [error instantáneo](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#caso-lineal) como hacíamos con el perceptrón simple. En nuestro caso vamos a usar la **suma del error cuadrático instantáneo**:
 
 $$
 \xi(n) = \frac{1}{2}\sum_{j=1}^{M} e_j^2(n)
@@ -91,11 +91,11 @@ La razón de hacer el cuadrado de los errores es la de evitar que errores negati
 
 Ahora, aplicando el método del gradiente sobre $\xi$, obtenemos
 
+<a id="custom-gradiente"></a>
+
 $$
 \Delta w_{ji}(n) = -\mu \frac{\partial \xi(n)}{\partial w_{ji}(n)}
 $$
-
-^f9e2b0
 
 donde, aplicando regla de la cadena, tenemos que
 
@@ -129,7 +129,7 @@ $$
 
 (fíjense que es simplemente el negativo de la regla de la cadena para $v_j$ salteándonos $e_j$)
 
-Entonces podemos expresar el [[#^f9e2b0|gradiente]] como
+Entonces podemos expresar el [gradiente](#custom-gradiente) como
 
 $$
 \Delta w_{ji}(n) = \mu\delta_j(n) y_i(n)
@@ -137,7 +137,7 @@ $$
 
 (ojito con el signo $-$ que se lo comió $\delta$)
 
-Ahora, para el anteúltimo factor, necesitamos **derivar la función de activación**. En nuestro caso, la función [[Perceptron Simple#Otras funciones de activación|sigmoidea simétrica]]
+Ahora, para el anteúltimo factor, necesitamos **derivar la función de activación**. En nuestro caso, la función [sigmoidea simétrica](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#otras-funciones-de-activaci%C3%B3n)
 
 $$
 \begin{align*}
@@ -216,14 +216,14 @@ $$
 
 entonces
 
+<a id="custom-gradiente-local-capa-iii"></a>
+
 $$
 \begin{align*}
 	\delta_j^{III} &= \frac{1}{2} 2e_j(n) \left( 0 - 1 \right) \frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
 	&= \frac{1}{2}e_j(n) (1+y_j^{III}(n))(1-y_j^{III}(n))
 \end{align*}
 $$
-
-^4b5187
 
 y finalmente el ajuste de la ultima capa nos queda como
 
@@ -277,7 +277,7 @@ $$
 \end{align*}
 $$
 
-donde vemos que aparece el [[#^4b5187|valor de gradiente local de la capa III]], por lo que nos queda
+donde vemos que aparece el [valor de gradiente local de la capa III](#custom-gradiente-local-capa-iii), por lo que nos queda
 
 $$
 \begin{align*}
