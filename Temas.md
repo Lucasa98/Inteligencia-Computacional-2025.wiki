@@ -1,7 +1,7 @@
-- [[Perceptron Simple|Perceptrón simple]]
-	- [[Perceptron Simple#La neurona biológica|Neurona biológica]]
-	- [[Perceptron Simple#Modelo simplificado de una neurona|Modelo simplificado]]
-	- [[Perceptron Simple#Método del gradiente|Método del gradiente]]
+- [Perceptrón simple](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple)
+	- [La neurona biológica](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#la-neurona-biol%C3%B3gica)
+	- [Modelo simplificado de una neurona](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#modelo-simplificado-de-una-neurona)
+	- [Método del gradiente](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#m%C3%A9todo-del-gradiente)
 - [[Perceptrón Multicapa|Perceptrón multicapa]]
 	- [[Perceptrón Multicapa#Regiones de decisión|Regiones de decisión]]
 	- [[Perceptrón Multicapa#Backpropagation (retropropagación)|Backpropagation]]
