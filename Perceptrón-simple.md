@@ -121,7 +121,13 @@ $$
 - Función sigmoidea:
 
 $$
-sig(z) = \frac{1 - e^{-az}}{1 + e^{-az}}
+sig(x) = \frac{1}{1 + e^{-ax}}
+$$
+
+- Funcion sigmoidea simétrica:
+
+$$
+sig(x) = \frac{2}{1 + e^{-ax}} - 1
 $$
 
 - Gaussiana
