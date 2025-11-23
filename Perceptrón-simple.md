@@ -133,6 +133,8 @@ $$
 
 En el entrenamiento que vimos (**entrenamiento por corrección del error**), ajustábamos los pesos según si habían contribuido de forma positiva o negativa respecto al error. El concepto detrás del método del gradiente no se aleja mucho de esto, consiste en **mover los pesos en la dirección en que se reduce el error, la cual es la dirección opuesta a su gradiente respecto a los pesos**. De esta forma, nuestro ajuste sería:
 
+<a id="ecu-ajuste"></a>
+
 $$
 w(n+1) = w(n) - \mu \nabla_w\xi(w(n))
 $$
@@ -154,12 +156,12 @@ El gradiente del error respecto a los pesos en la iteración $n$ nos queda como
 
 $$
 \begin{align*}
-	\nabla_we^2(n) &= 2[d(n) - \langle w(n),x(n)\rangle](-x(n)) \quad \text{, donde }\frac{\partial \langle w(n), x(n) \rangle}{\partial w} = -x(n)\\
+	\nabla_we^2(n) &= 2\[d(n) - \langle w(n),x(n) \rangle \]\(-x(n)\) \quad \text{, donde } \frac{\partial \langle w(n), x(n) \rangle }{\partial w} = -x(n)\\
 	&= 2e(n)(-x(n))
 \end{align*}
 $$
 
-si esto lo reemplazamos en la [[#^a29142|ecuación de ajuste]] para $w(n+1)$, tenemos que
+si esto lo reemplazamos en la [ecuación de ajuste](#ecu-ajuste) para $w(n+1)$, tenemos que
 
 $$
 w(n+1) = w(n) + 2\mu e(n) x(n)
