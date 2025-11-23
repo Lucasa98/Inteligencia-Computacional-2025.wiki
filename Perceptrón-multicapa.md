@@ -4,13 +4,13 @@ Un problema que nos encontramos con el perceptrón simple es que las **regiones 
 
 Al conectar las salidas de algunas neuronas con las entradas de otras, podemos lograr una mayor capacidad de generalización. Por ejemplo, en el caso del XOR, no existe una recta que lo resuelva (que incluya las regiones de salida $+1$ y excluya las de salida $-1$), pero podemos tener dos neuronas que *"encierren"* los casos de salida $+1$ y otra neurona que decida a partir de las salidas de estas dos neuronas.
 
-![[Inteligencia/rsc/XOR-multicapa.png]]
+[xor multicapa](https://github.com/user-attachments/assets/148c3522-c984-48bb-9a50-6f24aef1f274)
 
 ## Regiones de decisión
 
 Las regiones de decisión que podemos generar según la arquitectura (cantidad de neuronas y capas) pueden verse en este diagrama.
 
-![[Inteligencia/rsc/regiones-decision.png]]
+[regiones decision](https://github.com/user-attachments/assets/9b873a62-c21a-4e31-825d-da19abcd1698)
 
 ## Arquitectura
 
@@ -22,6 +22,7 @@ Llamamos arquitectura a la cantidad de capas y de neuronas de cada capa. A las c
 
 Por cada capa, tendremos una matriz de pesos (entradas de la capa $\times$ neuronas en la capa) y un vector de salida (una salida por neurona).
 La notación que usaremos es la siguiente:
+
 $$
 \begin{align*}
 	x &: \text{vector de entradas}\\
@@ -63,6 +64,7 @@ $$
 	v_j^{III} = \langle w_j^{III}, y^{II} \rangle &\rightarrow y_j^{III} = \phi(v_j^{III})
 \end{align*}
 $$
+
 Podemos ver que las entradas de las siguientes capas son las salidas de la capa anterior
 
 También, como habíamos adelantado, podemos calcular la salida de todas las neuronas de la misma capa en una sola operación matricial
@@ -80,9 +82,11 @@ $$
 La pregunta que surge ahora es **cómo ajustar los pesos de cada neurona**.
 
 Primero debemos establecer un **criterio de error**. Dado que tendremos un vector de salida en lugar de una salida única, no podemos usar el [[Perceptron Simple#Caso lineal|error instantáneo]] como hacíamos con el perceptrón simple. En nuestro caso vamos a usar la **suma del error cuadrático instantáneo**:
+
 $$
 \xi(n) = \frac{1}{2}\sum_{j=1}^{M} e_j^2(n)
 $$
+
 La razón de hacer el cuadrado de los errores es la de evitar que errores negativos se compensen con errores positivos, y viceversa.
 
 Ahora, aplicando el método del gradiente sobre $\xi$, obtenemos
@@ -118,9 +122,11 @@ $$
 $$
 
 El resto de la cadena es lo que se llama **gradiente de error local instantáneo**:
+
 $$
 \delta_j = -\frac{\partial \xi(n)}{\partial y_j(n)}\frac{\partial y_j(n)}{\partial v_j(n)}
 $$
+
 (fíjense que es simplemente el negativo de la regla de la cadena para $v_j$ salteándonos $e_j$)
 
 Entonces podemos expresar el [[#^f9e2b0|gradiente]] como
@@ -182,10 +188,13 @@ $$
 ### Cálculo para cada capa
 
 Para la **capa de salida** (en nuestro caso, capa $III$)
+
 $$
 	\Delta w_{ji}^{III} = \mu \delta_j^{III}(n) y_i^{II}(n)\\
 $$
+
 donde
+
 $$
 \begin{align*}
 	\delta_j^{III} &= -\frac{\partial\xi(n)}{\partial y_j^{III}(n)}\frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
@@ -194,7 +203,9 @@ $$
 	&= -\frac{1}{2}\sum_m\frac{\partial e_m^2(n)}{\partial e_j(n)} \left( \frac{\partial d_j^{III}(n)}{\partial y_j^{III}(n)} - \frac{\partial y_j^{III}}{\partial y_j^{III}} \right) \frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
 \end{align*}
 $$
+
 sabiendo que
+
 $$
 \frac{\partial e_m^2(n)}{\partial y_j^{III}(n)} =
 \begin{cases}
@@ -202,7 +213,9 @@ $$
 	2e_m(n) \quad &\text{si }m = j
 \end{cases}
 $$
+
 entonces
+
 $$
 \begin{align*}
 	\delta_j^{III} &= \frac{1}{2} 2e_j(n) \left( 0 - 1 \right) \frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
@@ -273,6 +286,7 @@ $$
 $$
 
 por lo tanto, tenemos que el ajuste de pesos en la capa oculta $II$ es
+
 $$
 \begin{align*}
 	\Delta w_{ji}^{II}(n) &= \mu\delta_j^{II}(n)y_i^I(n)\\
@@ -283,10 +297,13 @@ $$
 ### Generalización
 
 En general, para una capa $p$ (que no sea la de salida), tendremos que
+
 $$
 \Delta w_{ji}^{(p)}(n) = \eta \langle \delta^{(p+1)}, w_j^{(p+1)} \rangle (1+y_j^{(p)}(n))(1-y_j^{(p)}(n))y_j^{(p-1)}(n)
 $$
+
 donde
+
 $$
 \begin{align*}
 	\Delta w_{ji}^{(p)}&\text{: ajuste al peso }i\text{ de la neurona }j\text{ de la capa }p\\
