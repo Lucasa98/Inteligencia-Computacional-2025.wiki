@@ -141,13 +141,13 @@ Ahora, para el anteúltimo factor, necesitamos **derivar la función de activaci
 
 $$
 \begin{align*}
-	\frac{\partial y_j(n)}{\partial v_j(n)} &= \frac{\partial \left\{ \frac{2}{1 + e^{-v_j(n)}} - 1 \right\}}{\partial v_j(n)}\\
+	\frac{\partial y_j(n)}{\partial v_j(n)} &= \frac{\partial \left[ \frac{2}{1 + e^{-v_j(n)}} - 1 \right]}{\partial v_j(n)}\\
 	&= \frac{0(1+e^{-v_j(n)}) - 2\frac{\partial (1+e^{-v_j(n)})}{\partial v_j(n)}}{(1+e^{-v_j(n)})^2} - \frac{\partial 1}{\partial v_j(n)}\\
 	&= 2 \frac{e^{-v_j(n)}}{(1 + e^{-v_j(n)})^2}\\
 	&= 2 \frac{1}{1 + e^{-v_j(n)}} \frac{e^{-v_j(n)}}{1 + e^{-v_j(n)}}\\
 	&= 2 \frac{1}{1 + e^{-v_j(n)}} \frac{-1+1+e^{-v_j(n)}}{1 + e^{-v_j(n)}}\\
-	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left\( \frac{-1}{1 + e^{-v_j(n)}} + \frac{1 + e^{-v_j(n)}}{1 + e^{-v_j(n)}} \right)\\
-	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left\( 1 - \frac{1}{1+e^{-v_j(n)}} \right)\\
+	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left( \frac{-1}{1 + e^{-v_j(n)}} + \frac{1 + e^{-v_j(n)}}{1 + e^{-v_j(n)}} \right)\\
+	&= 2 \frac{1}{1 + e^{-v_j(n)}} \left( 1 - \frac{1}{1+e^{-v_j(n)}} \right)\\
 \end{align*}
 $$
 
@@ -199,7 +199,7 @@ $$
 \begin{align*}
 	\delta_j^{III} &= -\frac{\partial\xi(n)}{\partial y_j^{III}(n)}\frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
 	&= -\frac{\partial\xi(n)}{\partial e_j(n)}\frac{\partial e_j(n)}{\partial y_j^{III}(n)}\frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
-	&= - \frac{\partial \left\{ \frac{1}{2} \sum_m e_m^2(n) \right\}}{\partial e_j(n)} \frac{\partial d_j^{III}(n) - y_j^{III}(n)}{\partial y_j^{III}(n)}\frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
+	&= - \frac{\partial \left[ \frac{1}{2} \sum_m e_m^2(n) \right]}{\partial e_j(n)} \frac{\partial d_j^{III}(n) - y_j^{III}(n)}{\partial y_j^{III}(n)}\frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
 	&= -\frac{1}{2}\sum_m\frac{\partial e_m^2(n)}{\partial e_j(n)} \left( \frac{\partial d_j^{III}(n)}{\partial y_j^{III}(n)} - \frac{\partial y_j^{III}}{\partial y_j^{III}} \right) \frac{1}{2}(1+y_j^{III}(n))(1-y_j^{III}(n))\\
 \end{align*}
 $$
@@ -242,7 +242,7 @@ donde
 $$
 \begin{align*}
 	\delta_j^{II} &= - \frac{\partial\xi(n)}{\partial y_j^{II}(n)}\frac{1}{2}(1+y_j^{II}(n))(1-y_j^{II}(n))\\
-	&= -\frac{\partial \left\{ \frac{1}{2}\sum_ke_k^2(n) \right\}}{\partial y_j^{II}(n)}\frac{1}{2}(1+y_j^{II}(n))(1-y_j^{II}(n))\\
+	&= -\frac{\partial \left[ \frac{1}{2}\sum_ke_k^2(n) \right]}{\partial y_j^{II}(n)}\frac{1}{2}(1+y_j^{II}(n))(1-y_j^{II}(n))\\
 	&= -\frac{1}{2}\sum_k\left(\frac{\partial e_k^2(n)}{\partial y_j^{II}(n)}\right)\frac{1}{2}(1+y_j^{II}(n))(1-y_j^{II}(n))\\
 	&= -\sum_k\left(e_k(n)\frac{\partial e_k(n)}{\partial y_j^{II}(n)}\right)\frac{1}{2}(1+y_j^{II}(n))(1-y_j^{II}(n))\\
 	&= -\sum_k\left(e_k(n) \frac{\partial e_k(n)}{\partial y_j^{III}(n)} \frac{\partial y_j^{III}(n)}{\partial v_j^{III}(n)} \frac{\partial v_j^{III}(n)}{\partial y_j^{II}(n)} \right)\frac{1}{2}(1+y_j^{II}(n))(1-y_j^{II}(n))\\
@@ -254,11 +254,11 @@ Uno por uno, los factores de la cadena
 $$
 \begin{align}
 	\frac{\partial e_k(n)}{\partial y_j^{III}(n)}
-		&= \frac{\partial\left\{ d_k^{III}(n) - y_k^{III}(n) \right\}}{\partial y_k^{III}(n)}\\
+		&= \frac{\partial\left[ d_k^{III}(n) - y_k^{III}(n) \right]}{\partial y_k^{III}(n)}\\
 		&= -1\\
 	\frac{\partial y_k^{III}(n)}{\partial v_k^{III}(n)} &= \frac{\partial \phi(v_k^{III})(n)}{\partial v_k^{III}(n)}\\
 	&= \frac{1}{2}(1+y_k^{III}(n))(1-y_k^{III}(n))\\
-	\frac{\partial v_k^{III}(n)}{\partial y_k^{II}(n)} &= \frac{\partial \left\{ \sum_m w_{km}^{III}y_m^{II}(n) \right\}}{\partial y_j^{II}(n)}\\
+	\frac{\partial v_k^{III}(n)}{\partial y_k^{II}(n)} &= \frac{\partial \left[ \sum_m w_{km}^{III}y_m^{II}(n) \right]}{\partial y_j^{II}(n)}\\
 	&= \sum_m w_{km}^{III}\frac{\partial y_m^{II}(n)}{\partial y_j^{II}(n)}, \quad \frac{\partial y_m^{II}(n)}{\partial y_j^{II}(n)} =
 	\begin{cases}
 		0 \quad \text{si }m\neq j\\
@@ -290,7 +290,7 @@ por lo tanto, tenemos que el ajuste de pesos en la capa oculta $II$ es
 $$
 \begin{align*}
 	\Delta w_{ji}^{II}(n) &= \mu\delta_j^{II}(n)y_i^I(n)\\
-	\Delta w_{ji}^{II} &= \eta\left[ \sum_k\delta_k^{III}w_{kj}^{III}(n) \right](1+y_j^{II}(n))(1-y_j^{II}(n))y_i^I(n)
+	\Delta w_{ji}^{II} &= \eta\left[ \sum_k\delta_k^{III}w_{kj}^{III}(n) \right]\(1+y_j^{II}(n)\)(1-y_j^{II}(n))y_i^I(n)
 \end{align*}
 $$
 
