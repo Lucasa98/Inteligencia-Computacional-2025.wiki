@@ -98,4 +98,3 @@
 		- [[Inteligencia de enjambres#Algoritmo de enjambre del mejor global (gEP)|Mejor global]]
 		- [[Inteligencia de enjambres#Algoritmo de mejor local|Mejor local]]
 - [[Lógica Borrosa|Lógica Borrosa]]
-	- 
