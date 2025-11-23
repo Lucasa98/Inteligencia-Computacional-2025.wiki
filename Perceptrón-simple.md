@@ -132,17 +132,17 @@ $$
 # Método del gradiente
 
 En el entrenamiento que vimos (**entrenamiento por corrección del error**), ajustábamos los pesos según si habían contribuido de forma positiva o negativa respecto al error. El concepto detrás del método del gradiente no se aleja mucho de esto, consiste en **mover los pesos en la dirección en que se reduce el error, la cual es la dirección opuesta a su gradiente respecto a los pesos**. De esta forma, nuestro ajuste sería:
+
 $$
 w(n+1) = w(n) - \mu \nabla_w\xi(w(n))
 $$
-
-^a29142
 
 Luego se verá, pero su principal aplicación es en [[Perceptrón Multicapa#Backpropagation (retropropagación)|back-propagation]].
 
 ## Caso lineal
 
 Bajo el criterio del **error instantáneo**
+
 $$
 \begin{align*}
 	e^2(n) &= [d(n) - y(n)]^2\\
@@ -160,6 +160,7 @@ $$
 $$
 
 si esto lo reemplazamos en la [[#^a29142|ecuación de ajuste]] para $w(n+1)$, tenemos que
+
 $$
 w(n+1) = w(n) + 2\mu e(n) x(n)
 $$
