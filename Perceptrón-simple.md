@@ -11,9 +11,10 @@ La neurona biológica está formada por las **dendritas**, que sirven como conex
 # Perceptrón simple
 
 Nombre que se le da a este modelo matemático de la neurona biológica.
+
 - Producto interno y umbral: es nuestro promedio ponderado.
 - Entrada extendida: es ese sesgo/umbral/bias tomado como una entrada mas con peso $-1$. De esta forma tenemos una sola sumatoria, que puede expresarse como un producto interno.
-- [[#Otras funciones de activación|Función de activación]]: $\phi(z)$ el valor de la salida de la neurona en función de la entrada (sumatoria). Hay varias funciones de activación.
+- [Función de activación](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#otras-funciones-de-activaci%C3%B3n): $\phi(z)$ el valor de la salida de la neurona en función de la entrada (sumatoria). Hay varias funciones de activación.
 	- Una función de activación realiza una linealización de la zona de transición (donde se salva la discontinuidad de $-1$ a $1$).
 	- La función sigmoidea también salva la discontinuidad con una pendiente no lineal. Permite variar un parámetro para definir la suavidad de la transición.
 	- Función Sigmoidea.
@@ -24,12 +25,14 @@ Nombre que se le da a este modelo matemático de la neurona biológica.
 
 El modelo de una neurona, que forma la base del diseño de redes neuronales, está formado por tres elementos:
 
-- Un **conjunto de sinapsis o conexiones**, caracterizados por un **peso**. Una señal $x_i$ en la entrada de la sinapsis $j$ conectada a la neurona $k$ es multiplicada por el **==peso sináptico==** $w_{jk}$. A diferencia de en una neurona biológica, aquí el peso sináptico puede tener valores negativos.
-- Un **==combinador lineal==**, que es un sumador de las señales de entrada, pesadas por sus respectivos *pesos sinápticos*.
-- Una **==función de activación==** que limita la amplitud de la salida de la neurona. También se la puede encontrar como *squashing function*. Normalmente la amplitud normalizada varía en el rango unitario $[0,1]$ o $[-1, 1]$ (nosotros usaremos este último).
+- Un **conjunto de sinapsis o conexiones**, caracterizados por un **peso**. Una señal $x_i$ en la entrada de la sinapsis $j$ conectada a la neurona $k$ es multiplicada por el **peso sináptico** $w_{jk}$. A diferencia de en una neurona biológica, aquí el peso sináptico puede tener valores negativos.
+- Un **combinador lineal**, que es un sumador de las señales de entrada, pesadas por sus respectivos *pesos sinápticos*.
+- Una **función de activación** que limita la amplitud de la salida de la neurona. También se la puede encontrar como *squashing function*. Normalmente la amplitud normalizada varía en el rango unitario $[0,1]$ o $[-1, 1]$ (nosotros usaremos este último).
 
-Este modelo incluye además un **umbral o sesgo** (*==bias==*), denotado por $b_k$, que tiene el efecto de aumentar o disminuir la suma neta para la función de activación.
+Este modelo incluye además un **umbral o sesgo** (*bias*), denotado por $b_k$, que tiene el efecto de aumentar o disminuir la suma neta para la función de activación.
+
 Matemáticamente podríamos describir la neurona $k$ como el siguiente par de ecuaciones:
+
 $$
 \begin{align*}
 	u_k &= \sum_{j=1}^{m}w_{kj}x_j\\
@@ -38,14 +41,15 @@ $$
 $$
 
 donde:
+
 - $x_1, x_2, ..., x_m$: son las señales de entrada,
-- $w_{k1}, w_{k2}, ..., w_{km}$: son los ==pesos sinápticos de la neurona== $k$,
-- $u_k$: es la salida del combinador lineal (==salida lineal==),
+- $w_{k1}, w_{k2}, ..., w_{km}$: son los pesos sinápticos de la neurona $k$,
+- $u_k$: es la salida del combinador lineal (salida lineal),
 - $b_k$: es el sesgo/bias,
 - $\phi()$: es la función de activación, y
-- $y_k$: es la ==señal de salida de la neurona==.
+- $y_k$: es la señal de salida de la neurona.
 
-![[Inteligencia/rsc/Pasted image 20250918220844.png]]
+![Modelo de neurona](https://github.com/user-attachments/assets/aece10c1-d76f-4733-847e-fe7806fa1fae)
 
 El sesgo $b_k$ es un parámetro externo de la neurona $k$, y podríamos combinar las ecuaciones tal que:
 
