@@ -1,10 +1,10 @@
-- [Perceptrón simple](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple)
+- [[Perceptrón simple|Perceptrón simple]]
 	- [La neurona biológica](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#la-neurona-biol%C3%B3gica)
 	- [Modelo simplificado de una neurona](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#modelo-simplificado-de-una-neurona)
 	- [Método del gradiente](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#m%C3%A9todo-del-gradiente)
 - [[Perceptrón Multicapa|Perceptrón multicapa]]
-	- [[Perceptrón Multicapa#Regiones de decisión|Regiones de decisión]]
-	- [[Perceptrón Multicapa#Backpropagation (retropropagación)|Backpropagation]]
+	- [Regiones de decisión](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#la-neurona-biol%C3%B3gica)
+	- [Backpropagation](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-multicapa#backpropagation-retropropagaci%C3%B3n)
 - [[Redes con funciones de base radial]]
 	- [[Redes con funciones de base radial#Entrenamiento|Entrenamiento no-supervisado]]
 		- [[Redes con funciones de base radial#k-means|k-means batch]]
