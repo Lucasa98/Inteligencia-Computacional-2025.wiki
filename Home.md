@@ -72,24 +72,24 @@
 	- Extracción
 	- Clasificador estadístico
 - [[Inteligencia Colectiva|Inteligencia Colectiva]]
-	- [[Inteligencia Colectiva#Autómatas|Autómatas]]
-	- [[Inteligencia Colectiva#Agentes|Agentes]]
+	- [Autómatas](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#aut%C3%B3matas)
+	- [Agentes](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#agentes)
 	- Inteligencia Colectiva
-		- [[Inteligencia Colectiva#Algoritmos genéticos|Algoritmos genéticos]]
-			- [[Inteligencia Colectiva#Representación|Representación]]
-			- [[Inteligencia Colectiva#Función de aptitud|Función de aptitud]]
-			- [[Inteligencia Colectiva#Operadores genéticos|Operadores Genéticos]]
-				- [[Inteligencia Colectiva#Operadores de selección|Operadores de selección]]
-					- [[Inteligencia Colectiva#Método de la ruleta|Ruleta]]
-					- [[Inteligencia Colectiva#Método de ventanas|Ventanas]]
-					- [[Inteligencia Colectiva#Método de competencias|Competencias]]
-				- [[Inteligencia Colectiva#Operadores de variación|Operadores de Variación]]
-					- [[Inteligencia Colectiva#Cruza simple|Cruza]]
-					- [[Inteligencia Colectiva#Mutación|Mutación]]
-				- [[Inteligencia Colectiva#Operadores de reemplazo|Operadores de reemplazo]]
-		- [[Inteligencia Colectiva#|Algoritmos evolutivos]]
-		- [[Inteligencia Colectiva#Programación genética|Programación genética]]
-	- [[Inteligencia Colectiva#Restricciones del dominio|Restricciones de dominio]]
+		- [Algoritmos genéticos](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#algoritmos-gen%C3%A9ticos)
+			- [Representación](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#representaci%C3%B3n)
+			- [Función de aptitud](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#funci%C3%B3n-de-aptitud)
+			- [Operadores Genéticos](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#operadores-gen%C3%A9ticos)
+				- [Operadores de selección](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#operadores-de-selecci%C3%B3n)
+					- [Ruleta](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#operadores-de-selecci%C3%B3n)
+					- [Ventanas](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#operadores-de-selecci%C3%B3n)
+					- [Competencias](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#operadores-de-selecci%C3%B3n)
+				- [Operadores de Variación](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#operadores-de-variaci%C3%B3n)
+					- [Cruza](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#cruza-simple)
+					- [Mutación](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#mutaci%C3%B3n)
+				- [Operadores de reemplazo](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#operadores-de-reemplazo)
+		- [Algoritmos evolutivos](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#particularidad-de-los-algoritmos-evolutivos)
+		- [Programación genética](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#programaci%C3%B3n-gen%C3%A9tica)
+	- [Restricciones de dominio](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Inteligencia-Colectiva#restricciones-del-dominio)
 - [[Inteligencia de enjambres|Inteligencia de Enjambres]]
 	- [[Inteligencia de enjambres#Colonia de hormigas|Colonia de Hormigas]]
 		- [[Inteligencia de enjambres#Colonia de hormigas simple (sACO)|sACO]]
