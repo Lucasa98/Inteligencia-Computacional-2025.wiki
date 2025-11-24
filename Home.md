@@ -5,9 +5,9 @@
 - [[Perceptrón Multicapa|Perceptrón multicapa]]
 	- [Regiones de decisión](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-simple#la-neurona-biol%C3%B3gica)
 	- [Backpropagation](https://github.com/Lucasa98/Inteligencia-Computacional-2025/wiki/Perceptr%C3%B3n-multicapa#backpropagation-retropropagaci%C3%B3n)
-- [[Redes con funciones de base radial]]
-	- [[Redes con funciones de base radial#Entrenamiento|Entrenamiento no-supervisado]]
-		- [[Redes con funciones de base radial#k-means|k-means batch]]
+- Redes con funciones de base radial
+	- Entrenamiento no-supervisado
+		- k-means batch
 		- k-means online
 	- Entrenamiento supervisado
 - Redes Neuronales Dinámicas
