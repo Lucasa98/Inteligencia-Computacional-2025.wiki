@@ -39,12 +39,13 @@ Algunas aplicaciones:
 - Agrupamiento no supervisado, **clasificación**.
 
 # Introducción
+
 ## Autómatas
 
 Es una estructura con **entradas** $X$, **salidas** $Y$, un **conjunto de estado** $E$ y un **conjunto de reglas** $D$ (que permiten cambiar de estados).
 
 $$
-A=<X,Y,E,D>
+A= < X,Y,E,D >
 $$
 
 Existe una extensión de esta estructura que nos permite definir una función $y = \lambda(x, E)$, que a partir de una entrada $x$ y el estado $E$ del autómata, obtenemos la salida del autómata.
@@ -61,10 +62,10 @@ Reglas de transición:
 Son una estructura con un **conjunto de autómatas** $A$, una **topología** $T$ (la forma en que se organizan) y una **conectividad** $C$ (cómo se conectan uno con otros).
 
 $$
-R = <A,T,C>
+R = < A,T,C >
 $$
 
-Existen distintas topologías, como en los mapas autoorganizativos (==TODO: Agregar link a SOM==).  En una **topología** ($T$) triangular, cada autómata tendrá tres vecinos, en una cuadrada tendrán cuatro, en una hexagonal tendrán seis.
+Existen distintas topologías, como en los mapas autoorganizativos.  En una **topología** ($T$) triangular, cada autómata tendrá tres vecinos, en una cuadrada tendrán cuatro, en una hexagonal tendrán seis.
 
 **Conectividad/acoplamiento**: definen qué autómata esta conectado con su vecino y hasta dónde llega esa conexión
 
@@ -109,8 +110,9 @@ Además posee **racionalidad social** si
 - y ese beneficio es más grande que las pérdidas.
 
 Para esto último podemos representar un poco más formalmente que
+
 $$
-	\text{utilidad esperada} = f(\text{utilidad individual}) + f(\text{utilidad social})
+\text{utilidad esperada} = f(\text{utilidad individual}) + f(\text{utilidad social})
 $$
 
 # Algoritmos genéticos
@@ -136,7 +138,7 @@ Entonces vemos que para este algoritmo necesitaremos:
 
 Los **genotipos** biológicos tienen nucleótidos, pero en nuestro caso usaremos bits (`0` y `1`). Por otro lado, los **fenotipos** (la expresión de los genotipos) biológicamente representan características como la forma de una hoja, etc., mientras que en nuestro caso será la solución al problema que queremos resolver (pesos, neuronas, etc.).
 
-![[Inteligencia/rsc/genotipo-fenotipo.png]]
+![genotipo fenotipo](https://github.com/user-attachments/assets/5f948a3d-3fe9-42ec-b3c3-8c5af18558dc)
 
 Necesitamos también definir el proceso de decodificación para convertir del espacio del genotipo al dominio del fenotipo. La codificación no se usa normalmente, pero se puede definir también de ser necesario.
 
@@ -162,12 +164,14 @@ y cada coordenada podría expresarse en 4 bits, teniendo en total 10 bits por ca
 ## Función de aptitud
 
 Esta función es la que medirá qué tan bien un individuo soluciona un problema. Y se requiere que cumpla ciertas características:
+
 - Monotonicidad: la función puede ser lineal o no lineal, pero de ser monótonamente creciente. Cuanto mejor resuelve el problema, mayor aptitud.
 - Precisión: una mala función de precisión me daría 2 valores distintos (bueno y malos, por ejemplo). Una buena función de aptitud debe tener buena granularidad y así poder distinguir individuos parecidos pero distintos
 - Suavidad regulable: puede cumplirse como no, no es estrictamente necesaria. La idea es que, mediante un parámetro, pueda cambiar la suavidad de la función, como por ejemplo en la sigmoidea
 - Penalización de la complejidad: queremos que ante dos soluciones válidas, se elija la más simple. En el caso de una red neuronal, querríamos la que tenga menos neuronas.
 
 Algunos ejemplos de funciones de aptitud son:
+
 - Promedios de error: en un clasificador podemos medir la tasa de aciertos, cuadrados medios, desviación media absoluta, error relativo medio, etc.
 - Estadísticas: podemos usar la varianza, la esperanza, etc.
 - Medidas de información: un poco más complejas, miden la cantidad de información de las soluciones, para medir la complejidad de la solución.
@@ -176,10 +180,13 @@ Algunos ejemplos de funciones de aptitud son:
 ### Ejemplos
 
 Para el caso de las figuras en la tela, podríamos tener una función
+
 $$
 f = - A_0 - A_1 - A_2
 $$
+
 donde
+
 $$
 \begin{align*}
 	A_0&\text{: area de la tela sin usar}\\
@@ -187,6 +194,7 @@ $$
 	A_2&\text{: area donde las figuras quedaron fuera de la tela}\\
 \end{align*}
 $$
+
 y además podemos agregar coeficientes, dando mayor importancia a algunos términos por sobre otros.
 
 Para el caso de un algoritmo que deba encontrar la mejor red neuronal para reconocer rostros, podríamos medir la cantidad de aciertos.
@@ -264,7 +272,6 @@ Otras variantes variantes dentro de la computación evolutiva.
 
 ## Estrategias de evolución
 
-
 Podríamos pensar que los parámetros que controlan la evolución podemos hacerlo **adaptables**. Esto quiere decir que podrían variar a lo largo de la evolución, o variar según los individuos o según el cromosoma. Podríamos incluso pensar en que se modifiquen automáticamente, *evolucionando* a su vez.
 
 Los parámetros que podemos variar son los ya vistos:
@@ -312,10 +319,11 @@ Trata sobre la generación automática de programas. Debemos entonces codificar 
 - Recursiones.
 - etc...
 
-![[Inteligencia/rsc/arbol-programacion-genetica.png]]
+![arbol programacion genetica](https://github.com/user-attachments/assets/ee78e289-4432-4543-b92e-c76656741df0)
 
 Vemos que puede pensarse en términos de árboles. Esto hace podamos entonces pensar también la cruza y las mutaciones en operaciones de árboles.
 Para una cruza, podemos seleccionar dos nodos al azar de cada árbol (cada individuo) e intercambiar las ramas por debajo de esos nodos.
+
 Para la mutación, se selecciona una rama a mutar, se **genera un árbol al azar** y se reemplaza la rama por este árbol generado. Esto nos requiere el poder generar un árbol al azar, elemento que antes no teníamos.
 
 # Restricciones del dominio
@@ -325,5 +333,5 @@ Algunas veces el problema requiere que restrinjamos el dominio de las soluciones
 - Rechazo o eliminación de inválidos: se valida el individuo y, en caso de ser inválidas, se descarta y se vuelve a generar. Esto trae como problema que podemos necesitar regenerar muchas veces los individuos, sobre todo en casos donde existen muchas soluciones inválidas en el dominio. Es más viable su aplicación en casos donde las soluciones invalidas posibles son bajas y la cantidad de individuos también es baja.
 - Reparación de material genético: suponiendo que podamos detectar y corregir problemas en el material genético cambiando algún bit. Una vez más, no es recomendable para casos donde tengamos muchos individuos, por el alto costo.
 - Modificación de operadores de variación: consiste en redefinir los operadores de cruza y mutación para que no generen individuos inválidos. Esto puede hacerse restringiendo los bits modificables.
-- Esquemas de penalización: lo vimos un poco [[#Ejemplo figuras en un lienzo|antes]], consiste en penalizar el valor de aptitud en caso de estar cometiendo un error (-1000 si se sale del lienzo, por ejemplo).
+- Esquemas de penalización: lo vimos un poco [antes](#Ejemplo figuras en un lienzo), consiste en penalizar el valor de aptitud en caso de estar cometiendo un error (-1000 si se sale del lienzo, por ejemplo).
 - Otros...
